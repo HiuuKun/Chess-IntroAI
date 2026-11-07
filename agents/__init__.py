@@ -6,6 +6,7 @@ from .stockfish_agent import StockfishAgent
 from .promotion_test_agent import PromotionTestAgent
 from .stockfish_agent_report import StockfishAgentReport
 from .alpha_beta_search import AlphaBetaSearchAgent
+from .alpha_beta_knowledge import AlphaBetaKnowledgeAgent
 
 AGENT_FACTORIES = {
     "Người chơi": HumanAgent,
@@ -14,6 +15,7 @@ AGENT_FACTORIES = {
     "mcts_improve": MCTSImproveAgent,
     "AlphaBeta": lambda: AlphaBetaSearchAgent(),
     "AlphaBeta_Search": lambda: AlphaBetaSearchAgent(),
+    "AlphaBeta_Knowledge": lambda: AlphaBetaKnowledgeAgent(),
     "Test phong tốt": PromotionTestAgent,
     "Stockfish": lambda: StockfishAgent(level=20),
     "StockfishReport": lambda: StockfishAgentReport(level=20)
